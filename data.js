@@ -16,19 +16,24 @@ window.SITE = {
         { big: '8.68', label: 'CGPA, first year' },
         { big: '334+', label: 'LeetCode problems' },
         { big: '13+', label: 'certificates' },
-        { big: '34', label: 'Google Cloud badges' }
+        { big: '600+', label: 'Larpathon builders' }
     ],
 
     journey: [
         {
-            when: 'Sep 2026 to now', title: 'Founding Head of Engineering (intern)', org: 'FschoolAI', where: 'San Francisco, CA · remote', current: true,
+            when: 'Sep 2026 to now', title: 'Founding Engineer', org: 'FschoolAI', where: 'San Francisco, CA · remote', current: true,
             points: [
-                'Lead MVP delivery for an AI study platform, setting priorities for a team of 8 shipping an AI tutor, live AI whiteboard rooms and an LLM Course Maker in TypeScript and React.',
-                'Cut AI tutor time-to-first-token from 14.9 s to 1.5 s by picking models from measurement (Haiku 0.7 s vs Gemini Flash-Lite 5.6 s), turning off thinking on streamed turns, and routing turns with a rule-based planner instead of a model call.',
-                'Fixed RAG grounding: course material reached only 0.1% of room turns because embeddings were built from prompt boilerplate and the search skipped the course corpus.',
-                'Built per-student LLM cost ledgers ($4/month cap, $0.27 mean) that drop heavy users to a cheaper model tier instead of cutting them off, with TTFT and cost-per-user monitoring.',
-                'Built cross-provider LLM failover with stream rescue, so one provider outage no longer breaks a session.',
-                'Shipped a Course Maker that turns a Canvas syllabus into a full course, an onboarding interview saved to student memory, and a safety filter that keeps self-harm language out of memory without a model call.'
+                'Cut AI tutor time-to-first-token from 14.9 s to 1.5 s via task-tiered model routing, disabling thinking on streamed turns, prompt caching, and a binary-heap turn queue (reggieTurnQueue) that prioritizes direct asks and cancels stale in-flight vision requests.',
+                'Fixed RAG grounding where course material reached only 0.1% of turns (prompt boilerplate in embeddings + empty table lookup) by routing clean queries to course_content, and shipped a Canvas-synced AI Course Maker + Yjs-synced live lesson whiteboard.',
+                'Led a full-stack security audit (20 files): replaced URL-query auth with Authorization: Bearer + constant-time SHA-256 checks, added SSRF guards (169.254.169.254 / private IPs) with 120/min rate limiting, fail-closed webhooks, and server-witnessed evidence gates.',
+                'Shipped idempotent Stripe one-time card billing with enforced daily tutor caps (57 files), per-student LLM cost ledgers ($4/mo cap, $0.27 mean) that tier down heavy users, and cross-provider stream failover.'
+            ]
+        },
+        {
+            when: 'Dec 2026', title: 'Founder & Host', org: 'Larpathon · Devpost',
+            points: [
+                'Hosted a 6-hour online AI build sprint on Devpost with 600+ participants and a $500 cash prize pool.',
+                'Enforced strict shipping rules: fresh blank GitHub repo, working live demo, and zero slide decks or mockups.'
             ]
         },
         {
@@ -36,7 +41,7 @@ window.SITE = {
             points: [
                 'Coordinator, SIH internal hackathon with HICON. Curated problem statements and hosted ceremonies for 150+ teams, 1,000+ students.',
                 'Organizer, HackIndia Spark11: 36-hour hackathon, 1,600+ builders, 529 teams.',
-                'Member, GDG Hyderabad. Google Cloud Facilitator 2026 with 34 Google Cloud skill badges.'
+                'Member, GDG Hyderabad.'
             ]
         },
         {
@@ -85,21 +90,6 @@ window.SITE = {
                 'The extension removes the hostile text from the page itself, so the assistant reading your tab gets the cleaned page.',
                 'Short labels never leave the browser. Only hidden sentences the rules cannot decide go to a judge, and one checkbox turns that off.',
                 'Search check opens the top five results in cloud browsers and scans them before an agent does.'
-            ]
-        },
-        {
-            id: 'ideator', tone: 'moss', name: 'Ideator', kicker: 'startup idea vs. the real market', cat: ['ai', 'web'],
-            repo: 'https://github.com/ronaksarda/ideator', viz: 'graph',
-            video: 'BAruAQ9rAyY',
-            hook: 'Pitch an idea. An agent walks a knowledge graph of real competitors to find the gap.',
-            desc: 'Live searches feed a FalkorDB graph. A Gemma agent works through it with MCP tools and saves its decision, linked to the evidence behind it.',
-            tags: ['Python', 'FalkorDB', 'MCP', 'Gemma', 'SerpApi'],
-            demo: ['Example idea in: "an app that splits grocery bills"', 'Search: Google results, Google Play apps and prices, Reddit complaints, in parallel', 'Graph: companies, prices, features and complaints written with MERGE, similar features linked SIMILAR_TO', 'Agent loop: lists graph tools over MCP, picks one per step, reads the result, repeats', 'record_decision: writes a Decision node linked to its evidence', '=Opening found, with every claim traceable to the graph'],
-            points: [
-                'Three live searches at once: competitors, Google Play names, ratings and prices, and Reddit complaints.',
-                'Everything lands in a FalkorDB graph, one per user session, using parameterized MERGE queries.',
-                'The agent picks one MCP graph tool per step and streams its reasoning to the UI in plain words.',
-                'The final decision is stored in the graph, linked to the evidence behind it.'
             ]
         },
         {
@@ -198,19 +188,6 @@ window.SITE = {
             ]
         },
         {
-            id: 'reader', tone: 'plum', name: 'Screen Reader Agent', kicker: 'local AI voice layer', cat: ['ai'], wip: true,
-            repo: 'https://github.com/ronaksarda/side-project', viz: 'wave',
-            hook: 'Highlight any text. Press F8. It reads it to you.',
-            desc: 'Offline-first screen reader with neural voices and a local LLM that explains text before reading it. Zero paid APIs.',
-            tags: ['Python', 'Ollama', 'qwen2.5', 'Neural TTS'],
-            points: [
-                'Works in PowerPoint, Word, PDFs, browsers, IDEs, Discord. Anywhere you can highlight text.',
-                'F8 reads verbatim. F9 has a local LLM explain or summarize first. Esc stops it.',
-                '100% local and private: no API keys, no cloud.',
-                'Still building, new modes landing soon.'
-            ]
-        },
-        {
             id: 'soulflow', tone: 'night', name: 'SoulFlow', kicker: 'real-time computer vision', cat: ['ai', 'systems'],
             repo: 'https://github.com/ronaksarda/SoulFlow', viz: 'trail',
             hook: 'Draw neon in the air. The UI changes color with your mood.',
@@ -229,7 +206,7 @@ window.SITE = {
         q: 'What brings you here?',
         answers: [
             { k: 'hire', label: "I'm a recruiter or hiring manager", line: 'I am open to internships from January 2027. These three show how I work, from shipped product to hard limits on an agent.', picks: ['couch', 'gitspace', 'ghosttext'] },
-            { k: 'build', label: "I'm building something", line: 'I like agents with hard limits, and C++ when speed matters. Start with these.', picks: ['ideator', 'ghosttext', 'ranker'] },
+            { k: 'build', label: "I'm building something", line: 'I like agents with hard limits, and C++ when speed matters. Start with these.', picks: ['alreadybuilt', 'ghosttext', 'ranker'] },
             { k: 'hack', label: 'I need a hackathon teammate', line: 'Smart India Hackathon, HackerRank Orchestrate, Redrob. These are the ones that shipped under a deadline.', picks: ['pramaan', 'labelsure', 'ranker'] },
             { k: 'look', label: 'Just looking', line: 'Fun ones first. Mr. Couch has a demo video.', picks: ['couch', 'soulflow', 'gitspace'] }
         ]
@@ -237,8 +214,7 @@ window.SITE = {
 
     hangar: [
         { name: 'Star', desc: 'An AI agent on your watch. Think Baymax, but on your wrist.', tags: 'AI agent · wearable', progress: 15 },
-        { name: 'Pink Verse', desc: 'Cross-platform desktop app in C++ and SFML.', tags: 'C++ · SFML', progress: 45 },
-        { name: 'Low-Key Connect', desc: 'Connect through LinkedIn and GitHub, but way more fun.', tags: 'full-stack', progress: 30, repo: 'https://github.com/ronaksarda/Low-Key-Connect' }
+        { name: 'Pink Verse', desc: 'Cross-platform desktop app in C++ and SFML.', tags: 'C++ · SFML', progress: 45 }
     ],
 
     lab: [
@@ -254,16 +230,15 @@ window.SITE = {
 
     trophies: [
         { big: 'WIN', title: 'DEV Hacktoberfest AI Challenge, Week 4', text: 'Winner, Best Use of Browserbase in Ghost in the Machine, the final week of the Hacktoberfest 2026 Open-Source AI Challenge (Nov 2026).', href: 'https://dev.to/ronaksarda/your-ai-is-hearing-voices-i-built-the-exorcist-4md', top: true },
+        { big: '600+', title: 'Larpathon · Founder & Host', text: 'Hosted a 6-hour online AI build sprint on Devpost with 600+ participants and a $500 cash prize pool.' },
         { big: '#329', title: 'HackerRank Orchestrate', text: 'Ranked #329 of 1,773 globally for an AI agent (June 2026).', cert: 'hackerrank' },
         { big: 'Top 7', title: 'CBIT COSC HackWeek', text: 'Top 7 of 800+ participants.' },
         { big: 'Top 15', title: 'Hacktoberfest 2026, NIAT Hyderabad', text: 'Top 15, competing solo.' },
         { big: 'Top 10', title: 'ViCoDathon 2026', text: "India's AI vibe-coding hackathon.", cert: 'abtalks' },
         { big: '#138', title: "ECSoC '26", text: 'Ranked 138 of 13,000+ in Elite Coders Summer of Code.', cert: 'ecsoc-appreciation' },
-        { big: 'R2', title: 'Citadel Securities', text: 'Reached the 2nd interview round (DSA) as a first-year.' },
         { big: 'R2', title: 'Adobe University Hackathon', text: 'Qualified for Round 2.' },
         { big: '2026', title: 'Google Solution Challenge', text: 'Build with AI prototype submission (Hack2Skill).', cert: 'solution-challenge' },
         { big: 'OSS', title: '7Blocks · Kepler', text: 'Contribution certificate for the open-source Kepler platform.', cert: '7B' },
-        { big: '34', title: 'Google Cloud Facilitator', text: '2026 facilitator · 34 Google Cloud skill badges.' },
         { big: '3007', title: 'TS EAPCET 2025', text: 'State rank 3007.' }
     ],
 
