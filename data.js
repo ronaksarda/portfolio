@@ -3,7 +3,7 @@ window.SITE = {
     discord: 'ronaksarda',
     email: 'rockysarda18@gmail.com',
     phone: '+91 93904 17137',
-    resume: 'assets/resume/Ronak_Sarda_Resume.pdf',
+    resume: 'assets/resume/Ronak_Sarda_Resume.pdf?v=20261222',
 
     links: [
         { k: 'GitHub', v: '@ronaksarda', href: 'https://github.com/ronaksarda' },
