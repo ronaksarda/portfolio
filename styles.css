@@ -259,7 +259,7 @@ h1 { margin: 0 0 30px; font: 400 clamp(26px, 4.6vw, 46px)/1.3 var(--pixel); text
 
 /* ---------- projects ---------- */
 
-.pgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+.pgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 14px; }
 
 .pcard {
     position: relative; overflow: hidden; min-height: 340px;
@@ -486,8 +486,8 @@ h1 { margin: 0 0 30px; font: 400 clamp(26px, 4.6vw, 46px)/1.3 var(--pixel); text
 
 .pc-art { flex: none; width: calc(100% + 44px); height: 104px; margin: -26px -22px 16px; opacity: .85; transition: opacity .3s var(--ease), transform .4s var(--ease); }
 .pcard:hover .pc-art { opacity: 1; transform: scale(1.04); }
-.pcard img.pc-still { filter: brightness(.55) saturate(.9); object-position: 50% 30%; -webkit-mask-image: linear-gradient(#000 40%, transparent 85%); mask-image: linear-gradient(#000 40%, transparent 85%); }
-.pcard:hover img.pc-still { filter: brightness(.7) saturate(1); }
+.pcard img.pc-still { filter: brightness(.28) saturate(.9); object-position: 50% 30%; -webkit-mask-image: linear-gradient(#000 40%, transparent 85%); mask-image: linear-gradient(#000 40%, transparent 85%); }
+.pcard:hover img.pc-still { filter: brightness(.38) saturate(1); }
 .sheet-band { position: relative; overflow: hidden; }
 .sheet-art { position: absolute; inset: 0; width: 100%; height: 100%; }
 .sheet-still { object-position: 50% 30%; }

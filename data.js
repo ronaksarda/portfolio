@@ -3,7 +3,7 @@ window.SITE = {
     discord: 'ronaksarda',
     email: 'rockysarda18@gmail.com',
     phone: '+91 93904 17137',
-    resume: 'assets/resume/Ronak_Sarda_Resume.pdf?v=20261222',
+    resume: 'assets/resume/Ronak_Sarda_Resume.pdf?v=20261226',
 
     links: [
         { k: 'GitHub', v: '@ronaksarda', href: 'https://github.com/ronaksarda' },
@@ -13,26 +13,28 @@ window.SITE = {
     ],
 
     facts: [
-        { big: '8.68', label: 'CGPA, first year' },
-        { big: '334+', label: 'LeetCode problems' },
-        { big: '13+', label: 'certificates' },
-        { big: '600+', label: 'Larpathon builders' }
+        { big: '1.5 s', label: 'AI tutor first response, down from 14.9 s' },
+        { big: '22', label: 'pull requests merged at FschoolAI' },
+        { big: '994', label: 'people joined the hackathon I ran' },
+        { big: '339', label: 'LeetCode problems solved' }
     ],
 
     journey: [
         {
             when: 'Sep 2026 to now', title: 'Founding Engineer', org: 'FschoolAI', where: 'San Francisco, CA · remote', current: true,
             points: [
-                'Cut AI tutor time-to-first-token from 14.9 s to 1.5 s via task-tiered model routing, disabling thinking on streamed turns, prompt caching, and a binary-heap turn queue (reggieTurnQueue) that prioritizes direct asks and cancels stale in-flight vision requests.',
-                'Fixed RAG grounding where course material reached only 0.1% of turns (prompt boilerplate in embeddings + empty table lookup) by routing clean queries to course_content, and shipped a Canvas-synced AI Course Maker + Yjs-synced live lesson whiteboard.',
-                'Led a full-stack security audit (20 files): replaced URL-query auth with Authorization: Bearer + constant-time SHA-256 checks, added SSRF guards (169.254.169.254 / private IPs) with 120/min rate limiting, fail-closed webhooks, and server-witnessed evidence gates.',
-                'Shipped idempotent Stripe one-time card billing with enforced daily tutor caps (57 files), per-student LLM cost ledgers ($4/mo cap, $0.27 mean) that tier down heavy users, and cross-provider stream failover.'
+                'Cut the AI tutor\'s first response from 14.9 s to 1.5 s with model routing, prompt caching and a priority queue for student questions.',
+                'Fixed retrieval so the tutor grounds its answers in the student\'s own course material.',
+                'Built Course Maker, which turns a Canvas syllabus into a course, and a live lesson whiteboard the AI draws on.',
+                'Shipped Stripe card billing with daily usage caps, and led a security audit covering auth, SSRF, rate limits and webhooks.',
+                '22 merged pull requests in TypeScript and React. I set priorities for a team of 8.'
             ]
         },
         {
-            when: 'Dec 2026', title: 'Founder & Host', org: 'Larpathon · Devpost',
+            when: 'Dec 2026', title: 'Founder & Lead Host', org: 'LARPATHON · Devpost',
             points: [
-                'Hosted a 6-hour online AI build sprint on Devpost with 600+ participants and a $500 cash prize pool.',
+                'Started and led a 6-hour online build sprint with two co-hosts: 994 participants and 241 submitted projects.',
+                'Brought in Name.com as sponsor. One announcement post reached 98,781 impressions.',
                 'Enforced strict shipping rules: fresh blank GitHub repo, working live demo, and zero slide decks or mockups.'
             ]
         },
@@ -46,23 +48,23 @@ window.SITE = {
         },
         {
             when: 'Aug 2025 to May 2029', title: 'B.E. Information Technology', org: 'CBIT, Hyderabad', where: 'CGPA 8.68 / 10 (first year) · TS EAPCET 2025 rank 3007',
-            points: ['CS50x (Harvard, via edX) · HackerRank Gold in C & C++ · 334+ LeetCode problems.', 'Taking Probability for AI (Stanford) right now.']
+            points: ['CS50x (Harvard, via edX) · HackerRank Gold in C & C++ · 339 LeetCode problems.', 'Oracle Cloud Infrastructure AI Foundations Associate, December 2026.', 'Taking Probability for AI (Stanford) right now.']
         }
     ],
 
     projects: [
         {
-            id: 'couch', tone: 'brick', name: 'Mr. Couch', kicker: 'desktop AI agent with a personality', cat: ['ai', 'systems'],
-            repo: 'https://github.com/ronaksarda/couch', img: 'https://raw.githubusercontent.com/ronaksarda/couch/main/screenshots/00-cover.png',
-            video: '06nU40L9qhY',
-            hook: 'A lazy, slightly rude roommate in the corner of your screen. He does your chores anyway.',
-            desc: 'Voice or text agent for Windows. Gemma 4 plans each request; a checklist in code decides what it may actually do.',
-            tags: ['TypeScript', 'Electron', 'Gemma 4', 'Mastra', 'ElevenLabs'],
+            id: 'ghosttext', tone: 'night', name: 'Ghost Text', kicker: 'prompt-injection cleaner', cat: ['ai', 'systems'], win: 'Winner · DEV Hacktoberfest Week 4',
+            repo: 'https://github.com/ronaksarda/ghost-text', img: 'https://raw.githubusercontent.com/ronaksarda/ghost-text/main/media/cover.png',
+            video: 'HSeiU1gsd0k',
+            hook: 'A web page can say one thing to you and another to your AI. Ghost Text finds the second one.',
+            desc: 'Browser extension, page checker and API that find hidden text aimed at AI assistants and remove it before the assistant reads the page.',
+            tags: ['Python', 'Browser extension', 'Prompt injection', 'SerpApi'],
             points: [
-                'Opens files, plays YouTube, reads the screen, sets reminders, takes notes and drives lights, plugs and AC.',
-                'Every plan passes a tiered policy in code: read-only runs, changes need a tap on Yes, deleting or paying does not exist.',
-                'The model never sees real file paths or device addresses. File names and web pages are data, never instructions.',
-                'Hand-drawn in code with no image files. Insult him twice and the couch is closed until you say sorry.'
+                'Finds text hidden by white-on-white, 1px fonts, boxes pushed thousands of pixels off screen and invisible Unicode.',
+                'The extension removes the hostile text from the page itself, so the assistant reading your tab gets the cleaned page.',
+                'Short labels never leave the browser. Only hidden sentences the rules cannot decide go to a judge, and one checkbox turns that off.',
+                'Search check opens the top five results in cloud browsers and scans them before an agent does.'
             ]
         },
         {
@@ -79,17 +81,43 @@ window.SITE = {
             ]
         },
         {
-            id: 'ghosttext', tone: 'night', name: 'Ghost Text', kicker: 'prompt-injection cleaner', cat: ['ai', 'systems'], win: 'Winner · DEV Hacktoberfest Week 4',
-            repo: 'https://github.com/ronaksarda/ghost-text', img: 'https://raw.githubusercontent.com/ronaksarda/ghost-text/main/media/cover.png',
-            video: 'HSeiU1gsd0k',
-            hook: 'A web page can say one thing to you and another to your AI. Ghost Text finds the second one.',
-            desc: 'Browser extension, page checker and API that find hidden text aimed at AI assistants and remove it before the assistant reads the page.',
-            tags: ['Python', 'Browser extension', 'Prompt injection', 'SerpApi'],
+            id: 'stick', tone: 'brick', name: 'Stick', kicker: 'desktop AI agent', cat: ['ai', 'systems'], live: 'https://ronaksarda.github.io/stickman/',
+            repo: 'https://github.com/ronaksarda/stickman', img: 'https://raw.githubusercontent.com/ronaksarda/stickman/main/screenshots/stick.png',
+            hook: 'A little stickman on your Windows desktop. Tell him what to do and he does it on your PC.',
+            desc: 'Free, open-source desktop agent that opens apps, clicks, types and writes for you, by voice or text. Bring your own AI key, or run the model on your own PC.',
+            tags: ['TypeScript', 'Electron', 'AI agents', 'Ollama'],
             points: [
-                'Finds text hidden by white-on-white, 1px fonts, boxes pushed thousands of pixels off screen and invisible Unicode.',
-                'The extension removes the hostile text from the page itself, so the assistant reading your tab gets the cleaned page.',
-                'Short labels never leave the browser. Only hidden sentences the rules cannot decide go to a judge, and one checkbox turns that off.',
-                'Search check opens the top five results in cloud browsers and scans them before an agent does.'
+                'Works behind your windows, so you keep using the PC while he does the task.',
+                'Asks before he sends, installs, runs a command or bins a file. Full control turns those prompts off, but permanent deletes and spending still ask.',
+                'No server. Keys stay on your PC, and requests go only to the AI you pick.',
+                'Early version with an installer. In the last test, 4 of 5 tasks worked the first time.'
+            ]
+        },
+        {
+            id: 'sendoff', tone: 'plum', name: 'Sendoff', kicker: 'internship application agent', cat: ['ai'], live: 'https://ronaksarda.github.io/sendoff/',
+            repo: 'https://github.com/ronaksarda/sendoff', img: 'https://raw.githubusercontent.com/ronaksarda/sendoff/main/docs/screenshots/30-wrong-email.png',
+            hook: 'My agent applied for two internships that did not exist. So I taught it to turn mistakes into tests.',
+            desc: 'Reads a job post, blocks scams and dead addresses, finds a contact and drafts the email. It never sends without human approval.',
+            tags: ['TypeScript', 'Sentry Agent Tracing', 'Gemini', 'Evals'],
+            points: [
+                'Every run is traced, so a wrong email leads back to the exact step that caused it.',
+                'It once read "internal tools" as an internship. Marking a mistake now creates a test case.',
+                'It can propose a repair to its own job reader. The repair must pass hidden cases, and a person approves it.',
+                'Benchmark and live modes are kept apart. The benchmark cannot load a real resume or send mail.'
+            ]
+        },
+        {
+            id: 'pitwall', tone: 'moss', name: 'Pit Wall', kicker: 'undo for AI agents in Jira', cat: ['ai', 'web'],
+            repo: 'https://github.com/ronaksarda/pitwall', img: 'https://raw.githubusercontent.com/ronaksarda/pitwall/main/docs/images/rewind-preview.png',
+            video: 'ezKAZAD1juo',
+            hook: 'See what bots and AI agents changed in Jira, undo it safely, and make the next one ask first.',
+            desc: 'Atlassian Forge app that holds risky agent edits for review and rewinds bad ones without touching human work.',
+            tags: ['Atlassian Forge', 'Jira', 'AI agents'],
+            points: [
+                'In a test on demo issues, a faulty rule made 14 bad edits. Pit Wall undid 13 and kept the one a person had fixed.',
+                'Agents using its tools get each change applied, held for a person, or refused with a reason they can read.',
+                'Edits by other app accounts are logged and checked against the same rules.',
+                'Try a rule on past changes before you turn it on.'
             ]
         },
         {
@@ -103,6 +131,21 @@ window.SITE = {
                 'Three-stage funnel: keyword pre-filter to the top 3,000, local MiniLM semantic match, then a composite score.',
                 'Composite score: semantic match 50%, explicit skills 30%, behavioral signals 20%.',
                 'Plausibility check flags fabricated candidate histories. Streaming JSONL parser keeps RAM bounded.'
+            ]
+        },
+        {
+            id: 'ideator', tone: 'moss', name: 'Ideator', kicker: 'startup idea vs. the real market', cat: ['ai', 'web'],
+            repo: 'https://github.com/ronaksarda/ideator', viz: 'graph',
+            video: 'BAruAQ9rAyY',
+            hook: 'Pitch an idea. An agent walks a knowledge graph of real competitors to find the gap.',
+            desc: 'Live searches feed a FalkorDB graph. A Gemma agent works through it with MCP tools and saves its decision, linked to the evidence behind it.',
+            tags: ['Python', 'FalkorDB', 'MCP', 'Gemma', 'SerpApi'],
+            demo: ['Example idea in: "an app that splits grocery bills"', 'Search: Google results, Google Play apps and prices, Reddit complaints, in parallel', 'Graph: companies, prices, features and complaints written with MERGE, similar features linked SIMILAR_TO', 'Agent loop: lists graph tools over MCP, picks one per step, reads the result, repeats', 'record_decision: writes a Decision node linked to its evidence', '=Opening found, with every claim traceable to the graph'],
+            points: [
+                'Three live searches at once: competitors, Google Play names, ratings and prices, and Reddit complaints.',
+                'Everything lands in a FalkorDB graph, one per user session, using parameterized MERGE queries.',
+                'The agent picks one MCP graph tool per step and streams its reasoning to the UI in plain words.',
+                'The final decision is stored in the graph, linked to the evidence behind it.'
             ]
         },
         {
@@ -147,6 +190,18 @@ window.SITE = {
             ]
         },
         {
+            id: 'soulflow', tone: 'night', name: 'SoulFlow', kicker: 'real-time computer vision', cat: ['ai', 'systems'],
+            repo: 'https://github.com/ronaksarda/SoulFlow', viz: 'trail',
+            hook: 'Draw neon in the air. The UI changes color with your mood.',
+            desc: 'Hand tracking, gesture drawing and facial emotion classification at 45-60 FPS.',
+            tags: ['Python', 'OpenCV', 'MediaPipe', 'ONNX Runtime'],
+            points: [
+                'MediaPipe hand tracking with OneEuro filtering, so strokes feel like ink with no jitter.',
+                'Quantized ONNX model classifies facial emotion and recolors the whole HUD.',
+                'Split inference and rendering into separate processes: 25-30 FPS became 45-60 FPS.'
+            ]
+        },
+        {
             id: 'grantanchor', tone: 'ink', name: 'GrantAnchor', kicker: 'grant compliance with memory', cat: ['ai', 'web'], team: true,
             repo: 'https://github.com/ronaksarda/microsoft-hindsight', viz: 'budget',
             hook: 'Checks every expense against the grant rules before the money goes out.',
@@ -186,18 +241,6 @@ window.SITE = {
                 'Dry-run mode previews the plan with a dotted path.',
                 'Skips files still downloading or saved in the last 10 minutes.'
             ]
-        },
-        {
-            id: 'soulflow', tone: 'night', name: 'SoulFlow', kicker: 'real-time computer vision', cat: ['ai', 'systems'],
-            repo: 'https://github.com/ronaksarda/SoulFlow', viz: 'trail',
-            hook: 'Draw neon in the air. The UI changes color with your mood.',
-            desc: 'Hand tracking, gesture drawing and facial emotion classification at 45-60 FPS.',
-            tags: ['Python', 'OpenCV', 'MediaPipe', 'ONNX Runtime'],
-            points: [
-                'MediaPipe hand tracking with OneEuro filtering, so strokes feel like ink with no jitter.',
-                'Quantized ONNX model classifies facial emotion and recolors the whole HUD.',
-                'Split inference and rendering into separate processes: 25-30 FPS became 45-60 FPS.'
-            ]
         }
     ],
 
@@ -205,10 +248,10 @@ window.SITE = {
     ask: {
         q: 'What brings you here?',
         answers: [
-            { k: 'hire', label: "I'm a recruiter or hiring manager", line: 'I am open to internships from January 2027. These three show how I work, from shipped product to hard limits on an agent.', picks: ['couch', 'gitspace', 'ghosttext'] },
-            { k: 'build', label: "I'm building something", line: 'I like agents with hard limits, and C++ when speed matters. Start with these.', picks: ['alreadybuilt', 'ghosttext', 'ranker'] },
-            { k: 'hack', label: 'I need a hackathon teammate', line: 'Smart India Hackathon, HackerRank Orchestrate, Redrob. These are the ones that shipped under a deadline.', picks: ['pramaan', 'labelsure', 'ranker'] },
-            { k: 'look', label: 'Just looking', line: 'Fun ones first. Mr. Couch has a demo video.', picks: ['couch', 'soulflow', 'gitspace'] }
+            { k: 'hire', label: "I'm a recruiter or hiring manager", line: 'I am open to internships from January 2027. These three show how I work, from shipped product to hard limits on an agent.', picks: ['ghosttext', 'gitspace', 'stick'] },
+            { k: 'build', label: "I'm building something", line: 'I like agents with hard limits, and C++ when speed matters. Start with these.', picks: ['pitwall', 'ghosttext', 'ranker'] },
+            { k: 'hack', label: 'I need a hackathon teammate', line: 'These three shipped against a deadline. Ghost Text won.', picks: ['ghosttext', 'pitwall', 'sendoff'] },
+            { k: 'look', label: 'Just looking', line: 'Fun ones first. Fly around GitSpace, then meet Stick.', picks: ['gitspace', 'stick', 'ghosttext'] }
         ]
     },
 
@@ -230,16 +273,13 @@ window.SITE = {
 
     trophies: [
         { big: 'WIN', title: 'DEV Hacktoberfest AI Challenge, Week 4', text: 'Winner, Best Use of Browserbase in Ghost in the Machine, the final week of the Hacktoberfest 2026 Open-Source AI Challenge (Nov 2026).', href: 'https://dev.to/ronaksarda/your-ai-is-hearing-voices-i-built-the-exorcist-4md', top: true },
-        { big: '600+', title: 'Larpathon · Founder & Host', text: 'Hosted a 6-hour online AI build sprint on Devpost with 600+ participants and a $500 cash prize pool.' },
+        { big: '994', title: 'LARPATHON · Founder & Lead Host', text: '994 participants and 241 submitted projects in a 6-hour online build sprint on Devpost.', href: 'https://larpathon1.devpost.com/' },
         { big: '#329', title: 'HackerRank Orchestrate', text: 'Ranked #329 of 1,773 globally for an AI agent (June 2026).', cert: 'hackerrank' },
         { big: 'Top 7', title: 'CBIT COSC HackWeek', text: 'Top 7 of 800+ participants.' },
-        { big: 'Top 15', title: 'Hacktoberfest 2026, NIAT Hyderabad', text: 'Top 15, competing solo.' },
-        { big: 'Top 10', title: 'ViCoDathon 2026', text: "India's AI vibe-coding hackathon.", cert: 'abtalks' },
+        { big: 'Top 15', title: 'Hacktoberfest 2026, NIAT Hyderabad', text: 'Top 15 on the event platform, in a team of three.' },
         { big: '#138', title: "ECSoC '26", text: 'Ranked 138 of 13,000+ in Elite Coders Summer of Code.', cert: 'ecsoc-appreciation' },
         { big: 'R2', title: 'Adobe University Hackathon', text: 'Qualified for Round 2.' },
-        { big: '2026', title: 'Google Solution Challenge', text: 'Build with AI prototype submission (Hack2Skill).', cert: 'solution-challenge' },
-        { big: 'OSS', title: '7Blocks · Kepler', text: 'Contribution certificate for the open-source Kepler platform.', cert: '7B' },
-        { big: '3007', title: 'TS EAPCET 2025', text: 'State rank 3007.' }
+        { big: 'OSS', title: '7Blocks · Kepler', text: 'Contribution certificate for the open-source Kepler platform.', cert: '7B' }
     ],
 
     certs: [
@@ -247,17 +287,13 @@ window.SITE = {
         { id: 'microsoft-learn', title: 'Applied Skills: Agents in Microsoft Foundry', by: 'Microsoft · Jun 2026' },
         { id: 'ecsoc-appreciation', title: "ECSoC '26 · Rank 138", by: 'Elite Coders · 2026' },
         { id: '7B', title: 'Open-source contribution · Kepler', by: '7Blocks · Sep 2026' },
-        { id: 'abtalks', title: 'ViCoDathon 2026', by: 'Aug 2026' },
-        { id: 'solution-challenge', title: 'Solution Challenge 2026', by: 'Google for Developers × H2S' },
-        { id: 'bootcamp-hyd', title: 'Build with AI Bootcamp, Hyderabad', by: 'Google for Developers · Jul 2026' },
         { id: 'agents-course', title: 'Fundamentals of Agents', by: 'Hugging Face · Jul 2026' },
-        { id: 'gemini', title: 'Gemini Certified Student', by: 'Google for Education' },
         { id: 'kaggle-python', title: 'Python', by: 'Kaggle · Jun 2026' },
         { id: 'git-github-merit', title: 'Git & GitHub · Certificate of Merit', by: 'COSC CBIT · Apr 2026' }
     ],
 
     stack: [
-        ['Languages', 'TypeScript', 'JavaScript', 'C++', 'C', 'Python', 'SQL', 'HTML', 'CSS', 'C++17', 'Bash'],
+        ['Languages', 'TypeScript', 'JavaScript', 'C++', 'C', 'Python', 'SQL', 'HTML', 'CSS', 'Bash'],
         ['AI and ML', 'RAG pipelines', 'Sentence-Transformers', 'Hugging Face', 'Llama 3.1', 'Groq / Qwen Vision', 'Gemini', 'Ollama', 'MCP', 'AI agents'],
         ['Web and backend', 'React', 'Node.js', 'Express', 'FastAPI', 'Flask', 'PostgreSQL', 'Supabase', 'Firebase', 'GitHub OAuth', 'Socket.IO'],
         ['Vision and tooling', 'OpenCV', 'MediaPipe', 'ONNX Runtime', 'Tesseract OCR', 'NumPy', 'Pandas', 'Git', 'Linux', 'GCC']

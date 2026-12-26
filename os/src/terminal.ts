@@ -57,9 +57,9 @@ export function exec(line: string): Result {
     }
     case 'cat':
       if (arg === 'experience.txt') return { out: SITE.journey.flatMap((j): Line[] => [head(`${j.title}, ${j.org}`), [[j.when, 'dim']], ...j.points.map((t) => '  ' + t), '']) };
-      if (arg === 'readme.txt') return { out: [head('Ronak Sarda'), 'Second-year IT at CBIT Hyderabad.', 'Founding Head of Engineering (intern) at FschoolAI.', 'Open to internships from January 2027.'] };
+      if (arg === 'readme.txt') return { out: [head('Ronak Sarda'), 'Second-year IT at CBIT Hyderabad.', 'Founding Engineer at FschoolAI.', 'Open to internships from January 2027.'] };
       return { out: [[[`cat: ${arg || '(nothing)'}: try readme.txt or experience.txt`, 'err']]] };
-    case 'whoami': return { out: [head('ronak sarda'), row('role', 8, 'founding head of engineering (intern), fschoolai'), row('school', 8, 'b.e. information technology, cbit hyderabad, class of 2029')] };
+    case 'whoami': return { out: [head('ronak sarda'), row('role', 8, 'founding engineer, fschoolai'), row('school', 8, 'b.e. information technology, cbit hyderabad, class of 2029')] };
     case 'stack': case 'neofetch': return { out: SITE.stack.flatMap(([k, ...v]): Line[] => [head(k), '  ' + v.join(', ')]) };
     case 'contact': return { out: [row('email', 10, SITE.email), row('discord', 10, SITE.discord), ...SITE.links.map((l) => row(l.k.toLowerCase(), 10, l.href))] };
     case 'plain': return { out: [[['switching to plain view', 'dim']]], action: { kind: 'plain' } };
@@ -72,7 +72,7 @@ export function exec(line: string): Result {
 // self-check, dev only
 if (import.meta.env.DEV) {
   console.assert((exec('open gitspace').action as { arg: string })?.arg === 'gitspace', 'open project');
-  console.assert((exec('open Mr. Couch').action as { arg: string })?.arg === 'couch', 'open by name');
+  console.assert((exec('open Stick').action as { arg: string })?.arg === 'stick', 'open by name');
   console.assert((exec('cd projects/').action as { kind: string })?.kind === 'projects', 'open folder');
   console.assert(JSON.stringify(exec('nope').out).includes('not found'), 'unknown command');
 }
