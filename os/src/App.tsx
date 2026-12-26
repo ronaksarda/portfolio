@@ -35,7 +35,7 @@ const TIPS: { text: string; kind?: string; arg?: string; look?: string[]; skip?:
   { text: "Hi! Short on time? I'll show you what's worth a look. Click me any time for the next tip." },
   { text: 'Start with Trophies. Ronak just won a DEV Hacktoberfest challenge.', kind: 'trophies', look: ['trophies'] },
   { text: 'Then Projects. Ghost Text is the winner, look for the WIN tag.', kind: 'project', arg: 'ghosttext', look: ['projects'] },
-  { text: 'experience.txt: what he does at FschoolAI, leading an 8-person team.', kind: 'work', look: ['work'] },
+  { text: 'experience.txt: what he ships at FschoolAI, and the 994-person hackathon he ran.', kind: 'work', look: ['work'] },
   { text: 'resume.pdf has it all on one page. contact.card if you want to talk.', kind: 'resume', look: ['resume', 'contact'] },
   { text: 'Lab, In progress, Certificates and Terminal are extras. Skip them if you are busy.', look: [], skip: ['lab', 'hangar', 'certs', 'terminal', 'readme'] },
 ];
@@ -149,11 +149,11 @@ function DeskIcon({ icon, label, onOpen, thumb, mark }: { icon: IconName; label:
 // picked by the trophy's big label so reordering data.js does not swap stickers
 const STICKERS = [
   { big: 'WIN', rot: -5, x: 52, y: 6, color: '#FF7A45' },
+  { big: '994', rot: 4, x: 58, y: 30, color: '#7CC4F2' },
   { big: '#329', rot: -7, x: 74, y: 10, color: '#F2B134' },
   { big: 'Top 7', rot: 5, x: 86, y: 26, color: '#F28AB8' },
   { big: 'Top 15', rot: -4, x: 72, y: 42, color: '#C9B6F2' },
   { big: '#138', rot: 6, x: 86, y: 58, color: '#8FE3C0' },
-  { big: 'Top 10', rot: -2, x: 74, y: 72, color: '#9CC8F5' },
 ];
 
 function Stickers({ onOpen }: { onOpen: () => void }) {
@@ -213,8 +213,8 @@ function Content({ win, open }: { win: Win; open: Open }) {
     case 'readme': return (
       <article className="paper">
         <h1>Hi, I'm Ronak Sarda.</h1>
-        <p>Second-year IT student at CBIT Hyderabad, and Founding Head of Engineering (intern) at FschoolAI, where I lead an 8-person team shipping an AI study platform.</p>
-        <p>I build AI agents with hard limits, and reach for C++ when speed matters. Open to internships from January 2027.</p>
+        <p>Second-year IT student at CBIT Hyderabad, and Founding Engineer at FschoolAI, an AI study platform, where I cut the tutor's first response from 14.9 seconds to 1.5.</p>
+        <p>I build AI agents and work on the part after the demo: speed, security and mistakes. Open to AI and full-stack internships from January 2027.</p>
         <h2>Using this computer</h2>
         <ul>
           <li>Click any icon on the left.</li>
