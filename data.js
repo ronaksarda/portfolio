@@ -3,7 +3,7 @@ window.SITE = {
     discord: 'ronaksarda',
     email: 'rockysarda18@gmail.com',
     phone: '+91 93904 17137',
-    resume: 'assets/resume/Ronak_Sarda_Resume.pdf?v=20261226',
+    resume: 'assets/resume/Ronak_Sarda_Resume.pdf?v=20261226b',
 
     links: [
         { k: 'GitHub', v: '@ronaksarda', href: 'https://github.com/ronaksarda' },
@@ -39,10 +39,9 @@ window.SITE = {
             ]
         },
         {
-            when: '2026', title: 'Technical Member', org: 'HICON, CBIT · GDG Hyderabad',
+            when: '2026', title: 'Technical Team Member', org: 'HICON, CBIT · GDG Hyderabad',
             points: [
-                'Coordinator, SIH internal hackathon with HICON. Curated problem statements and hosted ceremonies for 150+ teams, 1,000+ students.',
-                'Organizer, HackIndia Spark11: 36-hour hackathon, 1,600+ builders, 529 teams.',
+                'Part of the technical team for the college round of Smart India Hackathon and for HackIndia Spark11.',
                 'Member, GDG Hyderabad.'
             ]
         },
