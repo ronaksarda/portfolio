@@ -33,9 +33,9 @@
     /* ---------- about ---------- */
     $('#about-body').innerHTML = `
         <div class="about-text">
-            <p class="lead">I'm Ronak, a second-year IT student at CBIT Hyderabad and Founding Engineer at <b>FschoolAI</b>.</p>
+            <p class="lead">I'm Ronak, a second-year IT student at CBIT Hyderabad. I just finished a term as Founding Engineer Intern at <b>FschoolAI</b>.</p>
             <p>I build AI agents and work on the part after the demo: why it is slow, why it is wrong, and who could break it. At FschoolAI that meant cutting the tutor's first response from 14.9 seconds to 1.5. Outside work, Ghost Text won a DEV Hacktoberfest prize for removing hidden instructions from web pages before an AI reads them.</p>
-            <p>I also started LARPATHON, a one-day build sprint that 994 people joined.</p>
+            <p>I also started LARPATHON, a one-day build sprint that 994 people joined. <a href="https://hackathontv.com/blog/larpathon" target="_blank" rel="noopener">Hackathon TV interviewed me about it</a>.</p>
             <p><b>Open to AI and full-stack engineering internships from January 2027.</b></p>
         </div>
         <dl class="facts">${S.facts.map((f) => `<div><dt>${esc(f.big)}</dt><dd>${esc(f.label)}</dd></div>`).join('')}</dl>`;

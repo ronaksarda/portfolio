@@ -35,7 +35,7 @@ const TIPS: { text: string; kind?: string; arg?: string; look?: string[]; skip?:
   { text: "Hi! Short on time? I'll show you what's worth a look. Click me any time for the next tip." },
   { text: 'Start with Trophies. Ronak just won a DEV Hacktoberfest challenge.', kind: 'trophies', look: ['trophies'] },
   { text: 'Then Projects. Ghost Text is the winner, look for the WIN tag.', kind: 'project', arg: 'ghosttext', look: ['projects'] },
-  { text: 'experience.txt: what he ships at FschoolAI, and the 994-person hackathon he ran.', kind: 'work', look: ['work'] },
+  { text: 'experience.txt: what he shipped at FschoolAI, and the 994-person hackathon he ran.', kind: 'work', look: ['work'] },
   { text: 'resume.pdf has it all on one page. contact.card if you want to talk.', kind: 'resume', look: ['resume', 'contact'] },
   { text: 'Lab, In progress, Certificates and Terminal are extras. Skip them if you are busy.', look: [], skip: ['lab', 'hangar', 'certs', 'terminal', 'readme'] },
 ];
@@ -213,7 +213,7 @@ function Content({ win, open }: { win: Win; open: Open }) {
     case 'readme': return (
       <article className="paper">
         <h1>Hi, I'm Ronak Sarda.</h1>
-        <p>Second-year IT student at CBIT Hyderabad, and Founding Engineer at FschoolAI, an AI study platform, where I cut the tutor's first response from 14.9 seconds to 1.5.</p>
+        <p>Second-year IT student at CBIT Hyderabad. I was a Founding Engineer Intern at FschoolAI, an AI study platform, where I cut the tutor's first response from 14.9 seconds to 1.5.</p>
         <p>I build AI agents and work on the part after the demo: speed, security and mistakes. Open to AI and full-stack internships from January 2027.</p>
         <h2>Using this computer</h2>
         <ul>
