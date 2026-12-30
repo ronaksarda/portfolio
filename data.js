@@ -3,11 +3,11 @@ window.SITE = {
     discord: 'ronaksarda',
     email: 'rockysarda18@gmail.com',
     phone: '+91 93904 17137',
-    resume: 'assets/resume/Ronak_Sarda_Resume.pdf?v=20261226c',
+    resume: 'assets/resume/Ronak_Sarda_Resume.pdf?v=20261230',
 
     links: [
         { k: 'GitHub', v: '@ronaksarda', href: 'https://github.com/ronaksarda' },
-        { k: 'LinkedIn', v: '/in/ronak-sarda05', href: 'https://www.linkedin.com/in/ronak-sarda05/' },
+        { k: 'LinkedIn', v: '/in/ronaksarda1', href: 'https://www.linkedin.com/in/ronaksarda1/' },
         { k: 'LeetCode', v: 'ronnie0524', href: 'https://leetcode.com/u/ronnie0524/' },
         { k: 'HackerRank', v: 'ronnie0524', href: 'https://www.hackerrank.com/profile/ronnie0524' }
     ],
@@ -21,10 +21,11 @@ window.SITE = {
 
     journey: [
         {
-            when: 'Sep 2026 to now', title: 'Founding Engineer', org: 'FschoolAI', where: 'San Francisco, CA · remote', current: true,
+            when: 'Oct 2026 to Dec 2026', title: 'Founding Engineer Intern', org: 'FschoolAI', where: 'San Francisco, CA · remote',
             points: [
                 'Cut the AI tutor\'s first response from 14.9 s to 1.5 s with model routing, prompt caching and a priority queue for student questions.',
                 'Fixed retrieval so the tutor grounds its answers in the student\'s own course material.',
+                'Worked on the student messaging agent for iMessage and SMS: TypeScript backend and AI workflows.',
                 'Built Course Maker, which turns a Canvas syllabus into a course, and a live lesson whiteboard the AI draws on.',
                 'Shipped Stripe card billing with daily usage caps, and led a security audit covering auth, SSRF, rate limits and webhooks.',
                 '22 merged pull requests in TypeScript and React. I set priorities for a team of 8.'
@@ -35,6 +36,7 @@ window.SITE = {
             points: [
                 'Started and led a 6-hour online build sprint with two co-hosts: 994 participants and 241 submitted projects.',
                 'Brought in Name.com as sponsor. One announcement post reached 98,781 impressions.',
+                'Interviewed on Hackathon TV about how the event grew from an expected 60 people to around 1,000.',
                 'Enforced strict shipping rules: fresh blank GitHub repo, working live demo, and zero slide decks or mockups.'
             ]
         },
@@ -273,6 +275,7 @@ window.SITE = {
     trophies: [
         { big: 'WIN', title: 'DEV Hacktoberfest AI Challenge, Week 4', text: 'Winner, Best Use of Browserbase in Ghost in the Machine, the final week of the Hacktoberfest 2026 Open-Source AI Challenge (Nov 2026).', href: 'https://dev.to/ronaksarda/your-ai-is-hearing-voices-i-built-the-exorcist-4md', top: true },
         { big: '994', title: 'LARPATHON · Founder & Lead Host', text: '994 participants and 241 submitted projects in a 6-hour online build sprint on Devpost.', href: 'https://larpathon1.devpost.com/' },
+        { big: 'TV', title: 'Featured on Hackathon TV', text: 'Interviewed by Trav Lauren about running LARPATHON, with a full write-up (Dec 28, 2026).', href: 'https://hackathontv.com/blog/larpathon' },
         { big: '#329', title: 'HackerRank Orchestrate', text: 'Ranked #329 of 1,773 globally for an AI agent (June 2026).', cert: 'hackerrank' },
         { big: 'Top 7', title: 'CBIT COSC HackWeek', text: 'Top 7 of 800+ participants.' },
         { big: 'Top 15', title: 'Hacktoberfest 2026, NIAT Hyderabad', text: 'Top 15 on the event platform, in a team of three.' },
@@ -283,12 +286,18 @@ window.SITE = {
 
     certs: [
         { id: 'hackerrank', title: 'HackerRank Orchestrate · #329', by: 'HackerRank · Jun 2026' },
+        { id: 'fschoolai-internship', title: 'Founding Engineer Intern · Completion', by: 'FschoolAI · Dec 2026' },
+        { id: 'oracle-ai-foundations', title: 'OCI AI Foundations Associate', by: 'Oracle · Dec 2026' },
         { id: 'github-foundations', title: 'GitHub Foundations', by: 'Microsoft · Dec 2026' },
         { id: 'microsoft-learn', title: 'Applied Skills: Agents in Microsoft Foundry', by: 'Microsoft · Jun 2026' },
         { id: 'ecsoc-appreciation', title: "ECSoC '26 · Rank 138", by: 'Elite Coders · 2026' },
         { id: '7B', title: 'Open-source contribution · Kepler', by: '7Blocks · Sep 2026' },
+        { id: 'genai-academy', title: 'Gen AI Academy APAC · Cohort 3', by: 'Google Cloud and Hack2skill · Sep 2026' },
         { id: 'agents-course', title: 'Fundamentals of Agents', by: 'Hugging Face · Jul 2026' },
         { id: 'kaggle-python', title: 'Python', by: 'Kaggle · Jun 2026' },
+        { id: 'cs50x', title: 'CS50x', by: 'Harvard · 2025' },
+        { id: 'hacktoberfest-completionist', title: 'Hacktoberfest 2026 Completionist', by: 'MLH and DEV · Oct 2026' },
+        { id: 'nasa-space-apps', title: 'NASA Space Apps Challenge · Participation', by: 'NASA Space Apps · Nov 2026' },
         { id: 'git-github-merit', title: 'Git & GitHub · Certificate of Merit', by: 'COSC CBIT · Apr 2026' }
     ],
 
