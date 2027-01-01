@@ -3,7 +3,7 @@ window.SITE = {
     discord: 'ronaksarda',
     email: 'rockysarda18@gmail.com',
     phone: '+91 93904 17137',
-    resume: 'assets/resume/Ronak_Sarda_Resume.pdf?v=20261230',
+    resume: 'assets/resume/Ronak_Sarda_Resume.pdf?v=20270101',
 
     links: [
         { k: 'GitHub', v: '@ronaksarda', href: 'https://github.com/ronaksarda' },
@@ -21,7 +21,7 @@ window.SITE = {
 
     journey: [
         {
-            when: 'Oct 2026 to Dec 2026', title: 'Founding Engineer Intern', org: 'FschoolAI', where: 'San Francisco, CA · remote',
+            when: 'Oct 2026 to Dec 2026', title: 'Intern', org: 'FschoolAI', where: 'San Francisco, CA · remote',
             points: [
                 'Cut the AI tutor\'s first response from 14.9 s to 1.5 s with model routing, prompt caching and a priority queue for student questions.',
                 'Fixed retrieval so the tutor grounds its answers in the student\'s own course material.',
@@ -286,7 +286,7 @@ window.SITE = {
 
     certs: [
         { id: 'hackerrank', title: 'HackerRank Orchestrate · #329', by: 'HackerRank · Jun 2026' },
-        { id: 'fschoolai-internship', title: 'Founding Engineer Intern · Completion', by: 'FschoolAI · Dec 2026' },
+        { id: 'fschoolai-internship', title: 'Internship · Completion', by: 'FschoolAI · Dec 2026' },
         { id: 'oracle-ai-foundations', title: 'OCI AI Foundations Associate', by: 'Oracle · Dec 2026' },
         { id: 'github-foundations', title: 'GitHub Foundations', by: 'Microsoft · Dec 2026' },
         { id: 'microsoft-learn', title: 'Applied Skills: Agents in Microsoft Foundry', by: 'Microsoft · Jun 2026' },
