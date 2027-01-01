@@ -213,7 +213,7 @@ function Content({ win, open }: { win: Win; open: Open }) {
     case 'readme': return (
       <article className="paper">
         <h1>Hi, I'm Ronak Sarda.</h1>
-        <p>Second-year IT student at CBIT Hyderabad. I was a Founding Engineer Intern at FschoolAI, an AI study platform, where I cut the tutor's first response from 14.9 seconds to 1.5.</p>
+        <p>Second-year IT student at CBIT Hyderabad. I was an intern at FschoolAI, an AI study platform, where I cut the tutor's first response from 14.9 seconds to 1.5.</p>
         <p>I build AI agents and work on the part after the demo: speed, security and mistakes. Open to AI and full-stack internships from January 2027.</p>
         <h2>Using this computer</h2>
         <ul>

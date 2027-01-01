@@ -57,9 +57,9 @@ export function exec(line: string): Result {
     }
     case 'cat':
       if (arg === 'experience.txt') return { out: SITE.journey.flatMap((j): Line[] => [head(`${j.title}, ${j.org}`), [[j.when, 'dim']], ...j.points.map((t) => '  ' + t), '']) };
-      if (arg === 'readme.txt') return { out: [head('Ronak Sarda'), 'Second-year IT at CBIT Hyderabad.', 'Former Founding Engineer Intern at FschoolAI.', 'Open to internships from January 2027.'] };
+      if (arg === 'readme.txt') return { out: [head('Ronak Sarda'), 'Second-year IT at CBIT Hyderabad.', 'Former intern at FschoolAI.', 'Open to internships from January 2027.'] };
       return { out: [[[`cat: ${arg || '(nothing)'}: try readme.txt or experience.txt`, 'err']]] };
-    case 'whoami': return { out: [head('ronak sarda'), row('role', 8, 'former founding engineer intern, fschoolai'), row('school', 8, 'b.e. information technology, cbit hyderabad, class of 2029')] };
+    case 'whoami': return { out: [head('ronak sarda'), row('role', 8, 'former intern, fschoolai'), row('school', 8, 'b.e. information technology, cbit hyderabad, class of 2029')] };
     case 'stack': case 'neofetch': return { out: SITE.stack.flatMap(([k, ...v]): Line[] => [head(k), '  ' + v.join(', ')]) };
     case 'contact': return { out: [row('email', 10, SITE.email), row('discord', 10, SITE.discord), ...SITE.links.map((l) => row(l.k.toLowerCase(), 10, l.href))] };
     case 'plain': return { out: [[['switching to plain view', 'dim']]], action: { kind: 'plain' } };
